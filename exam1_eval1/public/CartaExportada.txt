@@ -1,0 +1,9 @@
+Array,Array,Array,Array,Array,Array,Array,Array
+C01,Café solo,Bebidas calientes,1.2,40
+C02,Café con leche,Bebidas calientes,1.5,35
+C03,Chocolate caliente,Bebidas calientes,2.2,3
+F01,Zumo de naranja natural,Bebidas frías,2.8,12
+F02,Limonada casera,Bebidas frías,2.5,0
+B01,Croissant,Bollería,1.4,20
+B02,Napolitana de chocolate,Bollería,1.6,4
+B03,Bizcocho de yogur,Bollería,2,8

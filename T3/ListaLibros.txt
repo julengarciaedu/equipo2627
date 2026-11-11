@@ -1,0 +1,103 @@
+Cien años de soledad;Gabriel García Márquez;Sudamericana;9788437604947;1967
+Don Quijote de la Mancha;Miguel de Cervantes;Francisco de Robles;9788424113736;1605
+1984;George Orwell;Secker & Warburg;9780451524935;1949
+Crimen y castigo;Fyodor Dostoevsky;The Russian Messenger;9780486415871;1866
+Orgullo y prejuicio;Jane Austen;T. Egerton;9780141439518;1813
+El señor de los anillos;J.R.R. Tolkien;Allen & Unwin;9780544003415;1954
+Matar a un ruiseñor;Harper Lee;J.B. Lippincott;9780060935467;1960
+Ulises;James Joyce;Sylvia Beach;9781840226355;1922
+En busca del tiempo perdido;Marcel Proust;Grasset;9782253081489;1913
+La metamorfosis;Franz Kafka;Kurt Wolff Verlag;9788437603322;1915
+Ficciones;Jorge Luis Borges;Sur;9788437600826;1944
+Rayuela;Julio Cortázar;Sudamericana;9788437600925;1963
+La ciudad y los perros;Mario Vargas Llosa;Seix Barral;9788432211484;1963
+Los miserables;Victor Hugo;A. Lacroix;9780451525260;1862
+Moby Dick;Herman Melville;Harper & Brothers;9781503280786;1851
+Guerra y paz;Leo Tolstoy;The Russian Messenger;9780199232765;1869
+El retrato de Dorian Gray;Oscar Wilde;Lippincott's Monthly;9780486278070;1890
+Drácula;Bram Stoker;Archibald Constable;9780486411095;1897
+Frankestein;Mary Shelley;Lackington;9780486282114;1818
+El hobbit;J.R.R. Tolkien;Allen & Unwin;9780547928227;1937
+Un mundo feliz;Aldous Huxley;Chatto & Windus;9780060850524;1932
+Fahrenheit 451;Ray Bradbury;Ballantine Books;9781451673319;1953
+Rebelión en la granja;George Orwell;Secker & Warburg;9780452284241;1945
+El principito;Antoine de Saint-Exupéry;Reynal & Hitchcock;9780156012195;1943
+Las aventuras de Huckleberry Finn;Mark Twain;Chatto & Windus;9780486280615;1884
+El gran Gatsby;F. Scott Fitzgerald;Charles Scribner's Sons;9780743273565;1925
+Cumbres borrascosas;Emily Brontë;Thomas Cautley Newby;9780141439556;1847
+Anna Karenina;Leo Tolstoy;The Russian Messenger;9780143035008;1877
+El proceso;Franz Kafka;Verlag Die Schmiede;9788437606187;1925
+La nausea;Jean-Paul Sartre;Gallimard;9782253003642;1938
+El extranjero;Albert Camus;Gallimard;9782070360024;1942
+El nombre de la rosa;Umberto Eco;Bompiani;9788845207024;1980
+El código Da Vinci;Dan Brown;Doubleday;9780385504201;2003
+Los pilares de la tierra;Ken Follett;Macmillan;9780451207143;1989
+Juego de tronos;George R.R. Martin;Bantam Spectra;9780553103540;1996
+Harry Potter y la piedra filosofal;J.K. Rowling;Bloomsbury;9780747532699;1997
+El alquimista;Paulo Coelho;HarperCollins;9780062502174;1988
+La sombra del viento;Carlos Ruiz Zafón;Planeta;9788408043641;2001
+La chica del tren;Paula Hawkins;Riverhead Books;9781594633669;2015
+El guardián entre el centeno;J.D. Salinger;Little, Brown;9780316769488;1951
+Las uvas de la ira;John Steinbeck;The Viking Press;9780143039433;1939
+El viejo y el mar;Ernest Hemingway;Charles Scribner's Sons;9780684801223;1952
+Lolita;Vladimir Nabokov;Olympia Press;9780679723165;1955
+Cazadores de sombras;Cassandra Clare;Margaret K. McElderry;9781416914280;2007
+Los juegos del hambre;Suzanne Collins;Scholastic;9780439023481;2008
+El psicoanalista;John Katzenbach;Ediciones B;9788466614501;2002
+It;Stephen King;Viking Press;9780450411434;1986
+Misery;Stephen King;Viking Press;9780450417399;1987
+Carrie;Stephen King;Doubleday;9780385086950;1974
+La historia interminable;Michael Ende;Thienemann;9783407787716;1979
+El perfume;Patrick Süskind;Diogenes Verlag;9783257228007;1985
+Los hombres que no amaban a las mujeres;Stieg Larsson;Norstedts Förlag;9780307269751;2005
+El silencio de los corderos;Thomas Harris;St. Martin's Press;9780312924584;1988
+Ángeles y demonios;Dan Brown;Pocket Books;9780743493468;2000
+La catedral del mar;Ildefonso Falcones;Grijalbo;9788425341570;2006
+El tiempo entre costuras;María Dueñas;Planeta;9788408093844;2009
+Patria;Fernando Aramburu;Tusquets;9788490663188;2016
+Todo esto te daré;Dolores Redondo;Planeta;9788408173560;2016
+La casa de los espíritus;Isabel Allende;Plaza & Janés;9788401332090;1982
+La tregua;Mario Benedetti;Alfa;9789974950245;1960
+El túnel;Ernesto Sabato;Sur;9788432211485;1948
+Pedro Páramo;Juan Rulfo;Fondo de Cultura Económica;9789681600311;1955
+La región más transparente;Carlos Fuentes;Fondo de Cultura Económica;9789681605606;1958
+Aura;Carlos Fuentes;Era;9789684112138;1962
+Los recuerdos del porvenir;Elena Garro;Joaquín Mortiz;9789682701212;1963
+Como agua para chocolate;Laura Esquivel;Planeta;9789684063042;1989
+Arráncame la vida;Ángeles Mastretta;Cal y Arena;9789684933479;1985
+La muerte de Artemio Cruz;Carlos Fuentes;Fondo de Cultura Económica;9789681601522;1962
+Noticias del imperio;Fernando del Paso;Diana;9789681314713;1987
+Los detectives salvajes;Roberto Bolaño;Anagrama;9788433968764;1998
+2666;Roberto Bolaño;Anagrama;9788433968771;2004
+El amor en los tiempos del cólera;Gabriel García Márquez;Oveja Negra;9788437600871;1985
+La vorágine;José Eustasio Rivera;Cervantes;9788483104321;1924
+Doña Bárbara;Rómulo Gallegos;Arbol;9789800100347;1929
+Martín Fierro;José Hernández;La Pampa;9789500390764;1872
+La tía Julia y el escribidor;Mario Vargas Llosa;Seix Barral;9788432211489;1977
+Los de abajo;Mariano Azuela;El Paso del Norte;9789684112139;1915
+El laberinto de la soledad;Octavio Paz;Fondo de Cultura Económica;9789681601523;1950
+La fiesta del chivo;Mario Vargas Llosa;Alfaguara;9788420442149;2000
+El otoño del patriarca;Gabriel García Márquez;Plaza & Janés;9788401320202;1975
+El coronel no tiene quien le escriba;Gabriel García Márquez;Aguiar;9788437600529;1961
+Crónica de una muerte anunciada;Gabriel García Márquez;Oveja Negra;9788437600536;1981
+El general en su laberinto;Gabriel García Márquez;Oveja Negra;9788437600543;1989
+Del amor y otros demonios;Gabriel García Márquez;Norma;9789580428640;1994
+Memoria de mis putas tristes;Gabriel García Márquez;Mondadori;9788439722655;2004
+La increíble y triste historia de la cándida Eréndira;Gabriel García Márquez;Barral;9788432209592;1972
+Sobre héroes y tumbas;Ernesto Sabato;Sudamericana;9789500716175;1961
+El aleph;Jorge Luis Borges;Losada;9789500390771;1949
+El libro de arena;Jorge Luis Borges;Emecé;9789500404430;1975
+La invención de Morel;Adolfo Bioy Casares;Losada;9789500390788;1940
+La tregua;Mario Benedetti;Alfa;9789974950246;1960
+Gracias por el fuego;Mario Benedetti;Alfa;9789974950253;1965
+Primavera con una esquina rota;Mario Benedetti;Alfa;9789974950260;1982
+La borra del café;Mario Benedetti;Alfaguara;9788420442156;1992
+Andamios;Mario Benedetti;Alfaguara;9788420442163;1996
+El obsceno pájaro de la noche;José Donoso;Seix Barral;9788432209608;1970
+Casa de campo;José Donoso;Seix Barral;9788432209615;1978
+El jardín de al lado;José Donoso;Seix Barral;9788432209622;1981
+La desesperanza;José Donoso;Alfaguara;9788420442170;1986
+Los cachorros;Mario Vargas Llosa;Seix Barral;9788432209639;1967
+Conversación en La Catedral;Mario Vargas Llosa;Seix Barral;9788432209646;1969
+Pantaleón y las visitadoras;Mario Vargas Llosa;Seix Barral;9788432209653;1973
+La guerra del fin del mundo;Mario Vargas Llosa;Seix Barral;9788432209660;1981

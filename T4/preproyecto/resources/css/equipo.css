@@ -609,3 +609,16 @@ div:has(> h2):has(> :not(h2)):not(form):not(nav) {
 .btn-delete:hover {
     background-color: #c0392b;
 }
+/* ===== LOGIN: errores de campo y enlaces ===== */
+p.error {
+    color: #c0392b;
+    font-size: 0.9rem;
+    margin: -10px 0 15px 0;
+}
+
+a.olvido {
+    display: inline-block;
+    margin-top: 10px;
+    color: var(--negro-medio);
+    font-size: 0.9rem;
+}

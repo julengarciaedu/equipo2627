@@ -1,0 +1,22 @@
+[
+    {
+        "id": 1,
+        "nombre": "Julen G",
+        "email": "julen.garcia.edu@gmail.com",
+        "contrasenia": "$2y$10$JdlXLIZgrh2lqwjurPc8.OLcOf2jPydNwQL/BIuUZDfFDFiFQE7yG",
+        "perfil": "administrador",
+        "fechanac": "12/03/1980",
+        "cambiopass": false,
+        "baja": false
+    },
+    {
+        "id": 2,
+        "nombre": "Garcia J",
+        "email": "user@miappchunga.com",
+        "contrasenia": "$2y$10$fxL1rBXQYbI3qVVq.0Sz/eutfnxM95yk6OCuBVSPpBEV4ThNggH0C",
+        "perfil": "usuario",
+        "fechanac": "12/03/2000",
+        "cambiopass": true,
+        "baja": false
+    }
+]

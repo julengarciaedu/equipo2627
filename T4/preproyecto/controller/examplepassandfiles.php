@@ -1,5 +1,9 @@
 <?php
 
+//Este código no pinta nada en este proyecto, es el que usamos en clase
+//para explicar el hash y el verify. Cambiadlo de carpeta porque lo acabaré
+//borrando de aquí
+
 $pass1 = "admin123";
 //Pruebo el hasheo por defecto
 $passhash = password_hash($pass1,PASSWORD_DEFAULT);
